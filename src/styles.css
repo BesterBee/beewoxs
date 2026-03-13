@@ -65,6 +65,7 @@ nav {
   background: var(--grad-blue); -webkit-background-clip: text;
   -webkit-text-fill-color: transparent; background-clip: text;
   letter-spacing: -0.02em;
+  margin-right: 5px;
 }
 .nav-bee { -webkit-text-fill-color: initial; }
 .nav-links { display: flex; gap: 2rem; list-style: none; }
